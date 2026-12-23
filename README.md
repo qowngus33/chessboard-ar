@@ -22,3 +22,9 @@ The sample [video](data/chessboard.MOV) and [calibration](result/calibration_res
 3. Run `python camera_calibration_to_txt.py` and inspect the result with [the distortion correction viewer](distortion_correction_from_txt.py).
 
 To change the shape of the overlay, start with [the point sampler](sample_point_from_orbit.py).
+
+## Read the overlay
+
+[The pose loop](pose_estimation.py) detects 70 inner corners and uses `solvePnP` to estimate the board-to-camera transform. The overlay shows the **camera center in board coordinates**, computed as `-R.T @ t`. Its units follow the square size used in calibration.
+
+The point cloud rotates by π/8 on each successful detection. When the board leaves the frame, the overlay disappears until the corners are detected again. If the video opens without an overlay, check the inner-corner count and whether the full pattern is visible.
