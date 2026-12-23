@@ -2,7 +2,7 @@
 
 A rotating cloud of 1,000 points follows a chessboard as the camera moves. The demo estimates the board pose in each frame, projects a 3D sphere onto the video, and displays the camera position in board coordinates.
 
-![Rotating point cloud projected onto a chessboard](https://github.com/qowngus33/simple_AR_maker/assets/83813866/b8adda79-f421-4782-9602-8083d69a908e)
+![Rotating point cloud projected onto a chessboard](https://github.com/qowngus33/chessboard-ar/assets/83813866/b8adda79-f421-4782-9602-8083d69a908e)
 
 ## Run the demo
 
